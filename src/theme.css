@@ -1,0 +1,16 @@
+/* This repo's own look. */
+:root { --ink: #2f2a3f; --soft: #6b6380; --bg: #f3eee2; --card: #fffdf6; --line: #d8cfb8; --violet: #5b3f8c; --sun: #e8c9a0; color: var(--ink); background: var(--bg); }
+.top { background: #35274f; }
+.list { grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+.list a, .stage, .read, details, .box, input, button, pre, .remember { border-radius: undefined; }
+.chip, .num { border-radius: undefined; }
+.box.on, .read code, li code, p code { background: #ece3f7; }
+.read pre code { background: none; }
+input { background: var(--card); }
+.remember { color: #2f2a3f; }
+@keyframes enter { from { opacity: 0; transform: perspective(500px) rotateY(60deg); } }
+.list a, .caption span, .story, details p { animation: enter 0.45s ease-out backwards; }
+.list li:nth-child(2n) a { animation-delay: 0.06s; }
+.list li:nth-child(3n) a { animation-delay: 0.12s; }
+.list a { border-bottom: 6px double var(--violet); text-align: center; min-height: 5rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
